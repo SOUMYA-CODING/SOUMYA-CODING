@@ -1,4 +1,4 @@
-<img src="assets/front-page.svg" width="100%" alt="The Sahu Times: Soumya Prakash Sahu, full-stack developer, builds AcadGrowth and Veyra, has shipped 17 apps, and researches AI for plant disease. Open to backend, full-stack and AI roles." />
+<img src="assets/notebook.svg" width="100%" alt="Notebook page: hi, I'm Soumya, full-stack developer from Bhubaneswar. AcadGrowth and Veyra, Rajmarg with 100+ downloads, plant disease AI research, 17+ apps shipped. Looking for my next team." />
 
 <p align="center">
 <a href="https://soumyasahu.in">Portfolio</a> &nbsp;·&nbsp;
